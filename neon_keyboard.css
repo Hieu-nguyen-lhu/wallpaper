@@ -366,7 +366,7 @@ h1 {
     flex-direction: column;
     gap: var(--gap);
     /* top padding = led-row height so rows line up with main keyboard */
-    padding-top: 18px;
+    padding-top: 21px;
 }
 
 .rc-row {
