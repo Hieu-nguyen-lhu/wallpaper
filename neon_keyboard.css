@@ -1,0 +1,390 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700&display=swap');
+
+:root {
+    --bg: #0e0e0e;
+    --gap: 5px;
+
+    /* Category colors from the periodic table */
+    --fn-color: #ecbe59;
+    /* alkali metal - gold */
+    --num-color: #dee955;
+    /* alkaline earth - lime */
+    --tab-color: #ec77a3;
+    /* lanthanoid - pink */
+    --caps-color: #fd8572;
+    /* transition metal - salmon */
+    --shift-color: #4cddf3;
+    /* post-transition - cyan */
+    --ctrl-color: #3aefb6;
+    /* metalloid - teal */
+    --alt-color: #759fff;
+    /* noble gas - blue */
+    --special-color: #c686cc;
+    /* actinoid - purple */
+    --letter-color: #52ee61;
+    /* other nonmetal - green */
+    --unknown-color: #cccccc;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Share Tech Mono', monospace;
+    padding: 40px 20px;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 50%, rgba(82, 238, 97, 0.03) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.1rem;
+    color: var(--letter-color);
+    text-shadow: 0 0 0.6vw var(--letter-color);
+    letter-spacing: 0.3em;
+    margin-bottom: 32px;
+    opacity: 0.85;
+}
+
+/* ----------------------------------------
+   KEYBOARD LAYOUT
+---------------------------------------- */
+
+.keyboard {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+    user-select: none;
+}
+
+.row {
+    display: flex;
+    gap: var(--gap);
+    align-items: flex-end;
+}
+
+/* ----------------------------------------
+   BASE KEY
+---------------------------------------- */
+
+.key {
+    position: relative;
+    border: 2px solid currentColor;
+    background: var(--bg);
+    color: var(--unknown-color);
+    cursor: pointer;
+    transition: transform 80ms, box-shadow 80ms, background 80ms;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 5px 7px 5px 7px;
+    min-height: 56px;
+    width: 56px;
+    text-shadow: 0 0 0.4vw currentColor;
+    overflow: hidden;
+}
+
+.key::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: currentColor;
+    opacity: 0;
+    transition: opacity 80ms;
+}
+
+.key:hover {
+    transform: scale(1.12);
+    box-shadow: 0 0 14px currentColor;
+    z-index: 10;
+}
+
+.key:hover::after {
+    opacity: 0.08;
+}
+
+.key.pressed {
+    transform: scale(0.93);
+    box-shadow: 0 0 24px currentColor, inset 0 0 12px rgba(255, 255, 255, 0.08);
+}
+
+.key.pressed::after {
+    opacity: 0.15;
+}
+
+/* ----------------------------------------
+   KEY LABEL AREAS
+---------------------------------------- */
+
+.key .num {
+    position: absolute;
+    top: 4px;
+    left: 5px;
+    font-size: 0.38rem;
+    opacity: 0.5;
+    line-height: 1;
+}
+
+.key .top-right {
+    font-size: 0.52rem;
+    text-align: right;
+    opacity: 0.7;
+    line-height: 1;
+}
+
+.key .main {
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-align: left;
+    line-height: 1;
+}
+
+.key .sub {
+    font-size: 0.45rem;
+    text-align: left;
+    opacity: 0.65;
+    line-height: 1;
+    letter-spacing: 0.05em;
+}
+
+/* ----------------------------------------
+   COLOR ASSIGNMENTS
+---------------------------------------- */
+
+.fn-key {
+    color: var(--fn-color);
+}
+
+.num-key {
+    color: var(--num-color);
+}
+
+.tab-key {
+    color: var(--tab-color);
+}
+
+.caps-key {
+    color: var(--caps-color);
+}
+
+.shift-key {
+    color: var(--shift-color);
+}
+
+.ctrl-key {
+    color: var(--ctrl-color);
+}
+
+.alt-key {
+    color: var(--alt-color);
+}
+
+.special-key {
+    color: var(--special-color);
+}
+
+.letter-key {
+    color: var(--letter-color);
+}
+
+/* ----------------------------------------
+   KEY WIDTHS (Proportional standard layout)
+---------------------------------------- */
+
+.w-1u {
+    width: 56px;
+}
+
+.w-1-25u {
+    width: 71px;
+}
+
+.w-1-5u {
+    width: 86px;
+}
+
+.w-1-75u {
+    width: 102px;
+}
+
+.w-2u {
+    width: 117px;
+}
+
+.w-2-25u {
+    width: 132px;
+}
+
+.w-2-75u {
+    width: 163px;
+}
+
+.w-6-25u {
+    width: 376px;
+}
+
+/* ----------------------------------------
+   F-ROW AND CLUSTER GAPS
+---------------------------------------- */
+
+.gap-sm {
+    width: 56px;
+    flex-shrink: 0;
+}
+
+.gap-xs {
+    width: 25px;
+    flex-shrink: 0;
+}
+
+.f-row {
+    margin-bottom: 15px;
+}
+
+/* ----------------------------------------
+   LED INDICATORS
+---------------------------------------- */
+
+.led-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+    padding-left: 4px;
+}
+
+.led {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 1px solid currentColor;
+    transition: box-shadow 200ms;
+}
+
+.led.caps-led {
+    color: var(--caps-color);
+}
+
+.led.num-led {
+    color: var(--num-color);
+}
+
+.led.scroll-led {
+    color: var(--ctrl-color);
+}
+
+.led.active {
+    background: currentColor;
+    box-shadow: 0 0 8px currentColor;
+}
+
+/* ----------------------------------------
+   LEGEND
+---------------------------------------- */
+
+.legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    margin-top: 28px;
+    font-size: 0.62rem;
+    max-width: 780px;
+    justify-content: center;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    opacity: 0.85;
+}
+
+.legend-dot {
+    width: 8px;
+    height: 8px;
+    border: 1.5px solid currentColor;
+    background: transparent;
+    border-radius: 1px;
+}
+
+.legend-item span {
+    color: #aaa;
+    font-size: 0.58rem;
+}
+
+/* ----------------------------------------
+   ARROW KEY CLUSTER
+   ↑ centered above ← ↓ →
+---------------------------------------- */
+
+.arrow-cluster-top {
+    display: flex;
+    justify-content: center;
+    width: calc(56px * 3 + 5px * 2);
+    /* 3 keys + 2 gaps */
+    align-self: flex-end;
+}
+
+.arrow-cluster-bottom {
+    display: flex;
+    gap: var(--gap);
+    width: calc(56px * 3 + 5px * 2);
+}
+
+/* ----------------------------------------
+   KEYBOARD WRAPPER: main + right cluster
+---------------------------------------- */
+
+.keyboard-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+/* ----------------------------------------
+   RIGHT CLUSTER
+   6 rows matching main keyboard rows
+---------------------------------------- */
+
+.right-cluster {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+    /* top padding = led-row height so rows line up with main keyboard */
+    padding-top: 18px;
+}
+
+.rc-row {
+    display: flex;
+    gap: var(--gap);
+    height: 56px;
+    /* same as key min-height */
+    align-items: center;
+}
+
+/* Row 3 (ASDF row) has no right-cluster keys — just a spacer */
+.rc-empty {
+    visibility: hidden;
+}
+
+/* Row 4 (Shift row): ↑ sits in the center column (col 2 of 3) */
+.rc-arrows-top {
+    justify-content: center;
+    /* total width = 3 keys + 2 gaps, center key sits in middle */
+    width: calc(56px * 3 + var(--gap) * 2);
+}
