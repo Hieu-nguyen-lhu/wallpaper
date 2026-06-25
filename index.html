@@ -2,385 +2,512 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Neon Keyboard</title>
-    <link rel="stylesheet" href="neon_keyboard.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Neon Keyboard</title>
+        <link rel="stylesheet" href="neon_keyboard.css">
 </head>
 
 <body>
 
-    <h1>KEYBOARD / BÀN PHÍM</h1>
+        <h1>KEYBOARD / BÀN PHÍM</h1>
 
-    <div class="keyboard-wrapper">
+        <div class="keyboard-wrapper">
 
-        <!-- ===================== MAIN BLOCK ===================== -->
-        <div class="keyboard" id="keyboard">
+                <!-- ===================== MAIN BLOCK ===================== -->
+                <div class="keyboard" id="keyboard">
 
-            <!-- LED indicators -->
-            <div class="led-row">
-                <div class="led caps-led" id="led-caps" title="Caps Lock"></div>
-                <div class="led num-led" id="led-num" title="Num Lock"></div>
-                <div class="led scroll-led" title="Scroll Lock"></div>
-            </div>
+                        <!-- LED indicators -->
+                        <div class="led-row">
+                                <div class="led caps-led" id="led-caps" title="Caps Lock"></div>
+                                <div class="led num-led" id="led-num" title="Num Lock"></div>
+                                <div class="led scroll-led" title="Scroll Lock"></div>
+                        </div>
 
-            <!-- Row 0: Esc + F1–F12 -->
-            <div class="row f-row">
-                <div class="key fn-key w-1u" data-key="Escape"><span class="num">1</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.62rem">Esc</span><span
-                        class="sub"></span></div>
-                <div class="gap-sm"></div>
-                <div class="key fn-key w-1u" data-key="F1"><span class="num">59</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F1</span><span
-                        class="sub">BrtDn</span></div>
-                <div class="key fn-key w-1u" data-key="F2"><span class="num">60</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F2</span><span
-                        class="sub">BrtUp</span></div>
-                <div class="key fn-key w-1u" data-key="F3"><span class="num">61</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F3</span><span
-                        class="sub">MsnCtrl</span></div>
-                <div class="key fn-key w-1u" data-key="F4"><span class="num">62</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F4</span><span
-                        class="sub">Search</span></div>
-                <div class="gap-xs"></div>
-                <div class="key fn-key w-1u" data-key="F5"><span class="num">63</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F5</span><span
-                        class="sub">Mute</span></div>
-                <div class="key fn-key w-1u" data-key="F6"><span class="num">64</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F6</span><span
-                        class="sub">Vol−</span></div>
-                <div class="key fn-key w-1u" data-key="F7"><span class="num">65</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F7</span><span
-                        class="sub">Vol+</span></div>
-                <div class="key fn-key w-1u" data-key="F8"><span class="num">66</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F8</span><span
-                        class="sub">Play</span></div>
-                <div class="gap-xs"></div>
-                <div class="key fn-key w-1u" data-key="F9"><span class="num">67</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F9</span><span
-                        class="sub">Prv</span></div>
-                <div class="key fn-key w-1u" data-key="F10"><span class="num">68</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F10</span><span
-                        class="sub">Nxt</span></div>
-                <div class="key fn-key w-1u" data-key="F11"><span class="num">87</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F11</span><span
-                        class="sub">PrtSc</span></div>
-                <div class="key fn-key w-1u" data-key="F12"><span class="num">88</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.75rem">F12</span><span
-                        class="sub">Power</span></div>
-            </div>
+                        <!-- Row 0: Esc + F1–F12 -->
+                        <div class="row f-row">
+                                <div class="key fn-key w-1u" data-key="Escape"><span class="num">1</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.62rem">Esc</span><span class="sub"></span></div>
+                                <div class="gap-sm"></div>
+                                <div class="key fn-key w-1u" data-key="F1"><span class="num">59</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F1</span><span class="sub">BrtDn</span></div>
+                                <div class="key fn-key w-1u" data-key="F2"><span class="num">60</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F2</span><span class="sub">BrtUp</span></div>
+                                <div class="key fn-key w-1u" data-key="F3"><span class="num">61</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F3</span><span class="sub">MsnCtrl</span>
+                                </div>
+                                <div class="key fn-key w-1u" data-key="F4"><span class="num">62</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F4</span><span class="sub">Search</span></div>
+                                <div class="gap-xs"></div>
+                                <div class="key fn-key w-1u" data-key="F5"><span class="num">63</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F5</span><span class="sub">Mute</span></div>
+                                <div class="key fn-key w-1u" data-key="F6"><span class="num">64</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F6</span><span class="sub">Vol−</span></div>
+                                <div class="key fn-key w-1u" data-key="F7"><span class="num">65</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F7</span><span class="sub">Vol+</span></div>
+                                <div class="key fn-key w-1u" data-key="F8"><span class="num">66</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F8</span><span class="sub">Play</span></div>
+                                <div class="gap-xs"></div>
+                                <div class="key fn-key w-1u" data-key="F9"><span class="num">67</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F9</span><span class="sub">Prv</span></div>
+                                <div class="key fn-key w-1u" data-key="F10"><span class="num">68</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F10</span><span class="sub">Nxt</span></div>
+                                <div class="key fn-key w-1u" data-key="F11"><span class="num">87</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F11</span><span class="sub">PrtSc</span></div>
+                                <div class="key fn-key w-1u" data-key="F12"><span class="num">88</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.75rem">F12</span><span class="sub">Power</span></div>
+                        </div>
 
-            <!-- Row 1: ` 1–0 - = Backspace -->
-            <div class="row">
-                <div class="key num-key w-1u" data-key="`"><span class="num">41</span><span
-                        class="top-right">~</span><span class="main">`</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="1"><span class="num">2</span><span
-                        class="top-right">!</span><span class="main">1</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="2"><span class="num">3</span><span
-                        class="top-right">@</span><span class="main">2</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="3"><span class="num">4</span><span
-                        class="top-right">#</span><span class="main">3</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="4"><span class="num">5</span><span
-                        class="top-right">$</span><span class="main">4</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="5"><span class="num">6</span><span
-                        class="top-right">%</span><span class="main">5</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="6"><span class="num">7</span><span
-                        class="top-right">^</span><span class="main">6</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="7"><span class="num">8</span><span
-                        class="top-right">&amp;</span><span class="main">7</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="8"><span class="num">9</span><span
-                        class="top-right">*</span><span class="main">8</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="9"><span class="num">10</span><span
-                        class="top-right">(</span><span class="main">9</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="0"><span class="num">11</span><span
-                        class="top-right">)</span><span class="main">0</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="-"><span class="num">12</span><span
-                        class="top-right">_</span><span class="main">−</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="="><span class="num">13</span><span
-                        class="top-right">+</span><span class="main">=</span><span class="sub"></span></div>
-                <div class="key special-key w-2u" data-key="Backspace"><span class="num">14</span><span
-                        class="top-right"></span><span class="main">⌫ Backspace</span><span class="sub"></span></div>
-            </div>
+                        <!-- Row 1: ` 1–0 - = Backspace -->
+                        <div class="row">
+                                <div class="key num-key w-1u" data-key="`"><span class="num">41</span><span
+                                                class="top-right">~</span><span class="main">`</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="1"><span class="num">2</span><span
+                                                class="top-right">!</span><span class="main">1</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="2"><span class="num">3</span><span
+                                                class="top-right">@</span><span class="main">2</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="3"><span class="num">4</span><span
+                                                class="top-right">#</span><span class="main">3</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="4"><span class="num">5</span><span
+                                                class="top-right">$</span><span class="main">4</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="5"><span class="num">6</span><span
+                                                class="top-right">%</span><span class="main">5</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="6"><span class="num">7</span><span
+                                                class="top-right">^</span><span class="main">6</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="7"><span class="num">8</span><span
+                                                class="top-right">&amp;</span><span class="main">7</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="8"><span class="num">9</span><span
+                                                class="top-right">*</span><span class="main">8</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="9"><span class="num">10</span><span
+                                                class="top-right">(</span><span class="main">9</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="0"><span class="num">11</span><span
+                                                class="top-right">)</span><span class="main">0</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="-"><span class="num">12</span><span
+                                                class="top-right">_</span><span class="main">−</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="="><span class="num">13</span><span
+                                                class="top-right">+</span><span class="main">=</span><span
+                                                class="sub"></span></div>
+                                <div class="key special-key w-2u" data-key="Backspace"><span class="num">14</span><span
+                                                class="top-right"></span><span class="main">⌫ Backspace</span><span
+                                                class="sub"></span></div>
+                        </div>
 
-            <!-- Row 2: Tab Q–P [ ] \ -->
-            <div class="row">
-                <div class="key tab-key w-1-5u" data-key="Tab"><span class="num">15</span><span
-                        class="top-right"></span><span class="main">⇥ Tab</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="q"><span class="num">16</span><span
-                        class="top-right">Q</span><span class="main">q</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="w"><span class="num">17</span><span
-                        class="top-right">W</span><span class="main">w</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="e"><span class="num">18</span><span
-                        class="top-right">E</span><span class="main">e</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="r"><span class="num">19</span><span
-                        class="top-right">R</span><span class="main">r</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="t"><span class="num">20</span><span
-                        class="top-right">T</span><span class="main">t</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="y"><span class="num">21</span><span
-                        class="top-right">Y</span><span class="main">y</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="u"><span class="num">22</span><span
-                        class="top-right">U</span><span class="main">u</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="i"><span class="num">23</span><span
-                        class="top-right">I</span><span class="main">i</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="o"><span class="num">24</span><span
-                        class="top-right">O</span><span class="main">o</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="p"><span class="num">25</span><span
-                        class="top-right">P</span><span class="main">p</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="["><span class="num">26</span><span
-                        class="top-right">{</span><span class="main">[</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="]"><span class="num">27</span><span
-                        class="top-right">}</span><span class="main">]</span><span class="sub"></span></div>
-                <div class="key num-key w-1-5u" data-key="\"><span class="num">43</span><span
-                        class="top-right">|</span><span class="main">\</span><span class="sub"></span></div>
-            </div>
+                        <!-- Row 2: Tab Q–P [ ] \ -->
+                        <div class="row">
+                                <div class="key tab-key w-1-5u" data-key="Tab"><span class="num">15</span><span
+                                                class="top-right"></span><span class="main">⇥ Tab</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="q"><span class="num">16</span><span
+                                                class="top-right">Q</span><span class="main">q</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="w"><span class="num">17</span><span
+                                                class="top-right">W</span><span class="main">w</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="e"><span class="num">18</span><span
+                                                class="top-right">E</span><span class="main">e</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="r"><span class="num">19</span><span
+                                                class="top-right">R</span><span class="main">r</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="t"><span class="num">20</span><span
+                                                class="top-right">T</span><span class="main">t</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="y"><span class="num">21</span><span
+                                                class="top-right">Y</span><span class="main">y</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="u"><span class="num">22</span><span
+                                                class="top-right">U</span><span class="main">u</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="i"><span class="num">23</span><span
+                                                class="top-right">I</span><span class="main">i</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="o"><span class="num">24</span><span
+                                                class="top-right">O</span><span class="main">o</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="p"><span class="num">25</span><span
+                                                class="top-right">P</span><span class="main">p</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="["><span class="num">26</span><span
+                                                class="top-right">{</span><span class="main">[</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="]"><span class="num">27</span><span
+                                                class="top-right">}</span><span class="main">]</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1-5u" data-key="\"><span class="num">43</span><span
+                                                class="top-right">|</span><span class="main">\</span><span
+                                                class="sub"></span></div>
+                        </div>
 
-            <!-- Row 3: Caps A–L ; ' Enter -->
-            <div class="row">
-                <div class="key caps-key w-1-75u" data-key="CapsLock" id="capskey"><span class="num">58</span><span
-                        class="top-right"></span><span class="main">⇪ Caps</span><span class="sub">Lock</span></div>
-                <div class="key letter-key w-1u" data-key="a"><span class="num">30</span><span
-                        class="top-right">A</span><span class="main">a</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="s"><span class="num">31</span><span
-                        class="top-right">S</span><span class="main">s</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="d"><span class="num">32</span><span
-                        class="top-right">D</span><span class="main">d</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="f"><span class="num">33</span><span
-                        class="top-right">F</span><span class="main">f</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="g"><span class="num">34</span><span
-                        class="top-right">G</span><span class="main">g</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="h"><span class="num">35</span><span
-                        class="top-right">H</span><span class="main">h</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="j"><span class="num">36</span><span
-                        class="top-right">J</span><span class="main">j</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="k"><span class="num">37</span><span
-                        class="top-right">K</span><span class="main">k</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="l"><span class="num">38</span><span
-                        class="top-right">L</span><span class="main">l</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key=";"><span class="num">39</span><span
-                        class="top-right">:</span><span class="main">;</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="'"><span class="num">40</span><span
-                        class="top-right">"</span><span class="main">'</span><span class="sub"></span></div>
-                <div class="key special-key w-2-25u" data-key="Enter"><span class="num">28</span><span
-                        class="top-right"></span><span class="main">↵ Enter</span><span class="sub"></span></div>
-            </div>
+                        <!-- Row 3: Caps A–L ; ' Enter -->
+                        <div class="row">
+                                <div class="key caps-key w-1-75u" data-key="CapsLock" id="capskey"><span
+                                                class="num">58</span><span class="top-right"></span><span class="main">⇪
+                                                Caps</span><span class="sub">Lock</span></div>
+                                <div class="key letter-key w-1u" data-key="a"><span class="num">30</span><span
+                                                class="top-right">A</span><span class="main">a</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="s"><span class="num">31</span><span
+                                                class="top-right">S</span><span class="main">s</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="d"><span class="num">32</span><span
+                                                class="top-right">D</span><span class="main">d</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="f"><span class="num">33</span><span
+                                                class="top-right">F</span><span class="main">f</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="g"><span class="num">34</span><span
+                                                class="top-right">G</span><span class="main">g</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="h"><span class="num">35</span><span
+                                                class="top-right">H</span><span class="main">h</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="j"><span class="num">36</span><span
+                                                class="top-right">J</span><span class="main">j</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="k"><span class="num">37</span><span
+                                                class="top-right">K</span><span class="main">k</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="l"><span class="num">38</span><span
+                                                class="top-right">L</span><span class="main">l</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key=";"><span class="num">39</span><span
+                                                class="top-right">:</span><span class="main">;</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="'"><span class="num">40</span><span
+                                                class="top-right">"</span><span class="main">'</span><span
+                                                class="sub"></span></div>
+                                <div class="key special-key w-2-25u" data-key="Enter"><span class="num">28</span><span
+                                                class="top-right"></span><span class="main">↵ Enter</span><span
+                                                class="sub"></span></div>
+                        </div>
 
-            <!-- Row 4: Shift Z–/ Shift -->
-            <div class="row">
-                <div class="key shift-key w-2-25u" data-key="ShiftLeft"><span class="num">42</span><span
-                        class="top-right"></span><span class="main">⇧ Shift</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="z"><span class="num">44</span><span
-                        class="top-right">Z</span><span class="main">z</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="x"><span class="num">45</span><span
-                        class="top-right">X</span><span class="main">x</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="c"><span class="num">46</span><span
-                        class="top-right">C</span><span class="main">c</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="v"><span class="num">47</span><span
-                        class="top-right">V</span><span class="main">v</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="b"><span class="num">48</span><span
-                        class="top-right">B</span><span class="main">b</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="n"><span class="num">49</span><span
-                        class="top-right">N</span><span class="main">n</span><span class="sub"></span></div>
-                <div class="key letter-key w-1u" data-key="m"><span class="num">50</span><span
-                        class="top-right">M</span><span class="main">m</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key=","><span class="num">51</span><span
-                        class="top-right">&lt;</span><span class="main">,</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="."><span class="num">52</span><span
-                        class="top-right">&gt;</span><span class="main">.</span><span class="sub"></span></div>
-                <div class="key num-key w-1u" data-key="/"><span class="num">53</span><span
-                        class="top-right">?</span><span class="main">/</span><span class="sub"></span></div>
-                <div class="key shift-key w-2-75u" data-key="ShiftRight"><span class="num">54</span><span
-                        class="top-right"></span><span class="main">⇧ Shift</span><span class="sub"></span></div>
-            </div>
+                        <!-- Row 4: Shift Z–/ Shift -->
+                        <div class="row">
+                                <div class="key shift-key w-2-25u" data-key="ShiftLeft"><span class="num">42</span><span
+                                                class="top-right"></span><span class="main">⇧ Shift</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="z"><span class="num">44</span><span
+                                                class="top-right">Z</span><span class="main">z</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="x"><span class="num">45</span><span
+                                                class="top-right">X</span><span class="main">x</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="c"><span class="num">46</span><span
+                                                class="top-right">C</span><span class="main">c</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="v"><span class="num">47</span><span
+                                                class="top-right">V</span><span class="main">v</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="b"><span class="num">48</span><span
+                                                class="top-right">B</span><span class="main">b</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="n"><span class="num">49</span><span
+                                                class="top-right">N</span><span class="main">n</span><span
+                                                class="sub"></span></div>
+                                <div class="key letter-key w-1u" data-key="m"><span class="num">50</span><span
+                                                class="top-right">M</span><span class="main">m</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key=","><span class="num">51</span><span
+                                                class="top-right">&lt;</span><span class="main">,</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="."><span class="num">52</span><span
+                                                class="top-right">&gt;</span><span class="main">.</span><span
+                                                class="sub"></span></div>
+                                <div class="key num-key w-1u" data-key="/"><span class="num">53</span><span
+                                                class="top-right">?</span><span class="main">/</span><span
+                                                class="sub"></span></div>
+                                <div class="key shift-key w-2-75u" data-key="ShiftRight"><span
+                                                class="num">54</span><span class="top-right"></span><span class="main">⇧
+                                                Shift</span><span class="sub"></span></div>
+                        </div>
 
-            <!-- Row 5: Ctrl ⌘ Alt Space Alt ⌘ ☰ Ctrl -->
-            <div class="row">
-                <div class="key ctrl-key w-1-25u" data-key="ControlLeft"><span class="num">29</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.65rem">Ctrl</span><span
-                        class="sub"></span></div>
-                <div class="key special-key w-1-25u" data-key="MetaLeft"><span class="num">—</span><span
-                        class="top-right"></span><span class="main">⌘</span><span class="sub"></span></div>
-                <div class="key alt-key w-1-25u" data-key="AltLeft"><span class="num">56</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.65rem">Alt</span><span
-                        class="sub"></span></div>
-                <div class="key letter-key w-6-25u" data-key=" "><span class="num">57</span><span
-                        class="top-right"></span><span class="main"></span><span class="sub"></span></div>
-                <div class="key alt-key w-1-25u" data-key="AltRight"><span class="num">100</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.65rem">Alt</span><span
-                        class="sub"></span></div>
-                <div class="key special-key w-1-25u" data-key="MetaRight"><span class="num">—</span><span
-                        class="top-right"></span><span class="main">⌘</span><span class="sub"></span></div>
-                <div class="key special-key w-1-25u" data-key="ContextMenu"><span class="num">—</span><span
-                        class="top-right"></span><span class="main">☰</span><span class="sub"></span></div>
-                <div class="key ctrl-key w-1-25u" data-key="ControlRight"><span class="num">97</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.65rem">Ctrl</span><span
-                        class="sub"></span></div>
-            </div>
+                        <!-- Row 5: Ctrl ⌘ Alt Space Alt ⌘ ☰ Ctrl -->
+                        <div class="row">
+                                <div class="key ctrl-key w-1-25u" data-key="ControlLeft"><span
+                                                class="num">29</span><span class="top-right"></span><span class="main"
+                                                style="font-size:0.65rem">Ctrl</span><span class="sub"></span></div>
+                                <div class="key special-key w-1-25u" data-key="MetaLeft"><span class="num">—</span><span
+                                                class="top-right"></span><span class="main">⌘</span><span
+                                                class="sub"></span></div>
+                                <div class="key alt-key w-1-25u" data-key="AltLeft"><span class="num">56</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.65rem">Alt</span><span class="sub"></span></div>
+                                <div class="key letter-key w-6-25u" data-key=" "><span class="num">57</span><span
+                                                class="top-right"></span><span class="main"></span><span
+                                                class="sub"></span></div>
+                                <div class="key alt-key w-1-25u" data-key="AltRight"><span class="num">100</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.65rem">Alt</span><span class="sub"></span></div>
+                                <div class="key special-key w-1-25u" data-key="MetaRight"><span
+                                                class="num">—</span><span class="top-right"></span><span
+                                                class="main">⌘</span><span class="sub"></span></div>
+                                <div class="key special-key w-1-25u" data-key="ContextMenu"><span
+                                                class="num">—</span><span class="top-right"></span><span
+                                                class="main">☰</span><span class="sub"></span></div>
+                                <div class="key ctrl-key w-1-25u" data-key="ControlRight"><span
+                                                class="num">97</span><span class="top-right"></span><span class="main"
+                                                style="font-size:0.65rem">Ctrl</span><span class="sub"></span></div>
+                        </div>
 
-        </div><!-- end .keyboard -->
+                </div><!-- end .keyboard -->
 
-        <!-- ===================== RIGHT CLUSTER ===================== -->
-        <div class="right-cluster">
+                <!-- ===================== RIGHT CLUSTER ===================== -->
+                <div class="right-cluster">
 
-            <!-- Row 0: PrtSc Scrl Pause (align with F-row) -->
-            <div class="rc-row f-row">
-                <div class="key special-key w-1u" data-key="PrintScreen"><span class="num">—</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.52rem">PrtSc</span><span
-                        class="sub"></span></div>
-                <div class="key special-key w-1u" data-key="ScrollLock"><span class="num">70</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.52rem">Scrl</span><span
-                        class="sub"></span></div>
-                <div class="key special-key w-1u" data-key="Pause"><span class="num">—</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.52rem">Pause</span><span
-                        class="sub"></span></div>
-            </div>
+                        <!-- Row 0: PrtSc Scrl Pause (align with F-row) -->
+                        <div class="rc-row f-row">
+                                <div class="key special-key w-1u" data-key="PrintScreen"><span class="num">—</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.52rem">PrtSc</span><span class="sub"></span></div>
+                                <div class="key special-key w-1u" data-key="ScrollLock"><span class="num">70</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.52rem">Scrl</span><span class="sub"></span></div>
+                                <div class="key special-key w-1u" data-key="Pause"><span class="num">—</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.52rem">Pause</span><span class="sub"></span></div>
+                        </div>
 
-            <!-- Row 1: Ins Home PgUp (align with number row) -->
-            <div class="rc-row">
-                <div class="key special-key w-1u" data-key="Insert"><span class="num">—</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.6rem">Ins</span><span
-                        class="sub"></span></div>
-                <div class="key special-key w-1u" data-key="Home"><span class="num">—</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.6rem">Home</span><span
-                        class="sub"></span></div>
-                <div class="key special-key w-1u" data-key="PageUp"><span class="num">—</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.6rem">PgUp</span><span
-                        class="sub"></span></div>
-            </div>
+                        <!-- Row 1: Ins Home PgUp (align with number row) -->
+                        <div class="rc-row">
+                                <div class="key special-key w-1u" data-key="Insert"><span class="num">—</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.6rem">Ins</span><span class="sub"></span></div>
+                                <div class="key special-key w-1u" data-key="Home"><span class="num">—</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.6rem">Home</span><span class="sub"></span></div>
+                                <div class="key special-key w-1u" data-key="PageUp"><span class="num">—</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.6rem">PgUp</span><span class="sub"></span></div>
+                        </div>
 
-            <!-- Row 2: Del End PgDn (align with QWERTY row) -->
-            <div class="rc-row">
-                <div class="key special-key w-1u" data-key="Delete"><span class="num">—</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.6rem">Del</span><span
-                        class="sub"></span></div>
-                <div class="key special-key w-1u" data-key="End"><span class="num">—</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.6rem">End</span><span
-                        class="sub"></span></div>
-                <div class="key special-key w-1u" data-key="PageDown"><span class="num">—</span><span
-                        class="top-right"></span><span class="main" style="font-size:0.6rem">PgDn</span><span
-                        class="sub"></span></div>
-            </div>
+                        <!-- Row 2: Del End PgDn (align with QWERTY row) -->
+                        <div class="rc-row">
+                                <div class="key special-key w-1u" data-key="Delete"><span class="num">—</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.6rem">Del</span><span class="sub"></span></div>
+                                <div class="key special-key w-1u" data-key="End"><span class="num">—</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.6rem">End</span><span class="sub"></span></div>
+                                <div class="key special-key w-1u" data-key="PageDown"><span class="num">—</span><span
+                                                class="top-right"></span><span class="main"
+                                                style="font-size:0.6rem">PgDn</span><span class="sub"></span></div>
+                        </div>
 
-            <!-- Row 3: empty (align with ASDF row) -->
-            <div class="rc-row rc-empty"></div>
+                        <!-- Row 3: empty (align with ASDF row) -->
+                        <div class="rc-row rc-empty"></div>
 
-            <!-- Row 4: empty left + ↑ + empty right (align with Shift row) -->
-            <div class="rc-row rc-arrows-top">
-                <div class="key special-key w-1u" data-key="ArrowUp"><span class="num"></span><span
-                        class="top-right"></span><span class="main" style="text-align:center;width:100%">↑</span><span
-                        class="sub"></span></div>
-            </div>
+                        <!-- Row 4: empty left + ↑ + empty right (align with Shift row) -->
+                        <div class="rc-row rc-arrows-top">
+                                <div class="key special-key w-1u" data-key="ArrowUp"><span class="num"></span><span
+                                                class="top-right"></span><span class="main"
+                                                style="text-align:center;width:100%">↑</span><span class="sub"></span>
+                                </div>
+                        </div>
 
-            <!-- Row 5: ← ↓ → (align with bottom row) -->
-            <div class="rc-row">
-                <div class="key special-key w-1u" data-key="ArrowLeft"><span class="num"></span><span
-                        class="top-right"></span><span class="main" style="text-align:center;width:100%">←</span><span
-                        class="sub"></span></div>
-                <div class="key special-key w-1u" data-key="ArrowDown"><span class="num"></span><span
-                        class="top-right"></span><span class="main" style="text-align:center;width:100%">↓</span><span
-                        class="sub"></span></div>
-                <div class="key special-key w-1u" data-key="ArrowRight"><span class="num"></span><span
-                        class="top-right"></span><span class="main" style="text-align:center;width:100%">→</span><span
-                        class="sub"></span></div>
-            </div>
+                        <!-- Row 5: ← ↓ → (align with bottom row) -->
+                        <div class="rc-row">
+                                <div class="key special-key w-1u" data-key="ArrowLeft"><span class="num"></span><span
+                                                class="top-right"></span><span class="main"
+                                                style="text-align:center;width:100%">←</span><span class="sub"></span>
+                                </div>
+                                <div class="key special-key w-1u" data-key="ArrowDown"><span class="num"></span><span
+                                                class="top-right"></span><span class="main"
+                                                style="text-align:center;width:100%">↓</span><span class="sub"></span>
+                                </div>
+                                <div class="key special-key w-1u" data-key="ArrowRight"><span class="num"></span><span
+                                                class="top-right"></span><span class="main"
+                                                style="text-align:center;width:100%">→</span><span class="sub"></span>
+                                </div>
+                        </div>
 
-        </div><!-- end .right-cluster -->
+                </div><!-- end .right-cluster -->
 
-    </div><!-- end .keyboard-wrapper -->
+        </div><!-- end .keyboard-wrapper -->
 
-    <!-- Legend -->
-    <div class="legend">
-        <div class="legend-item">
-            <div class="legend-dot" style="color:var(--fn-color);border-color:var(--fn-color)"></div><span
-                style="color:var(--fn-color)">Function Keys</span>
+        <!-- Legend -->
+        <div class="legend">
+                <div class="legend-item">
+                        <div class="legend-dot" style="color:var(--fn-color);border-color:var(--fn-color)"></div><span
+                                style="color:var(--fn-color)">Function Keys</span>
+                </div>
+                <div class="legend-item">
+                        <div class="legend-dot" style="color:var(--num-color);border-color:var(--num-color)"></div><span
+                                style="color:var(--num-color)">Numbers &amp; Symbols</span>
+                </div>
+                <div class="legend-item">
+                        <div class="legend-dot" style="color:var(--letter-color);border-color:var(--letter-color)">
+                        </div><span style="color:var(--letter-color)">Letters</span>
+                </div>
+                <div class="legend-item">
+                        <div class="legend-dot" style="color:var(--tab-color);border-color:var(--tab-color)"></div><span
+                                style="color:var(--tab-color)">Tab</span>
+                </div>
+                <div class="legend-item">
+                        <div class="legend-dot" style="color:var(--caps-color);border-color:var(--caps-color)"></div>
+                        <span style="color:var(--caps-color)">Caps Lock</span>
+                </div>
+                <div class="legend-item">
+                        <div class="legend-dot" style="color:var(--shift-color);border-color:var(--shift-color)"></div>
+                        <span style="color:var(--shift-color)">Shift</span>
+                </div>
+                <div class="legend-item">
+                        <div class="legend-dot" style="color:var(--ctrl-color);border-color:var(--ctrl-color)"></div>
+                        <span style="color:var(--ctrl-color)">Ctrl</span>
+                </div>
+                <div class="legend-item">
+                        <div class="legend-dot" style="color:var(--alt-color);border-color:var(--alt-color)"></div><span
+                                style="color:var(--alt-color)">Alt</span>
+                </div>
+                <div class="legend-item">
+                        <div class="legend-dot" style="color:var(--special-color);border-color:var(--special-color)">
+                        </div><span style="color:var(--special-color)">Special</span>
+                </div>
         </div>
-        <div class="legend-item">
-            <div class="legend-dot" style="color:var(--num-color);border-color:var(--num-color)"></div><span
-                style="color:var(--num-color)">Numbers &amp; Symbols</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-dot" style="color:var(--letter-color);border-color:var(--letter-color)"></div><span
-                style="color:var(--letter-color)">Letters</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-dot" style="color:var(--tab-color);border-color:var(--tab-color)"></div><span
-                style="color:var(--tab-color)">Tab</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-dot" style="color:var(--caps-color);border-color:var(--caps-color)"></div><span
-                style="color:var(--caps-color)">Caps Lock</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-dot" style="color:var(--shift-color);border-color:var(--shift-color)"></div><span
-                style="color:var(--shift-color)">Shift</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-dot" style="color:var(--ctrl-color);border-color:var(--ctrl-color)"></div><span
-                style="color:var(--ctrl-color)">Ctrl</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-dot" style="color:var(--alt-color);border-color:var(--alt-color)"></div><span
-                style="color:var(--alt-color)">Alt</span>
-        </div>
-        <div class="legend-item">
-            <div class="legend-dot" style="color:var(--special-color);border-color:var(--special-color)"></div><span
-                style="color:var(--special-color)">Special</span>
-        </div>
-    </div>
 
-    <script>
-        const keyMap = {
-            'Escape': 'Escape', 'F1': 'F1', 'F2': 'F2', 'F3': 'F3', 'F4': 'F4', 'F5': 'F5', 'F6': 'F6',
-            'F7': 'F7', 'F8': 'F8', 'F9': 'F9', 'F10': 'F10', 'F11': 'F11', 'F12': 'F12',
-            'Backquote': '`', 'Digit1': '1', 'Digit2': '2', 'Digit3': '3', 'Digit4': '4', 'Digit5': '5',
-            'Digit6': '6', 'Digit7': '7', 'Digit8': '8', 'Digit9': '9', 'Digit0': '0',
-            'Minus': '-', 'Equal': '=', 'Backspace': 'Backspace',
-            'Tab': 'Tab',
-            'KeyQ': 'q', 'KeyW': 'w', 'KeyE': 'e', 'KeyR': 'r', 'KeyT': 't', 'KeyY': 'y',
-            'KeyU': 'u', 'KeyI': 'i', 'KeyO': 'o', 'KeyP': 'p',
-            'BracketLeft': '[', 'BracketRight': ']', 'Backslash': '\\',
-            'CapsLock': 'CapsLock',
-            'KeyA': 'a', 'KeyS': 's', 'KeyD': 'd', 'KeyF': 'f', 'KeyG': 'g', 'KeyH': 'h',
-            'KeyJ': 'j', 'KeyK': 'k', 'KeyL': 'l',
-            'Semicolon': ';', 'Quote': "'", 'Enter': 'Enter',
-            'ShiftLeft': 'ShiftLeft', 'ShiftRight': 'ShiftRight',
-            'KeyZ': 'z', 'KeyX': 'x', 'KeyC': 'c', 'KeyV': 'v', 'KeyB': 'b', 'KeyN': 'n', 'KeyM': 'm',
-            'Comma': ',', 'Period': '.', 'Slash': '/',
-            'ControlLeft': 'ControlLeft', 'ControlRight': 'ControlRight',
-            'MetaLeft': 'MetaLeft', 'MetaRight': 'MetaRight',
-            'AltLeft': 'AltLeft', 'AltRight': 'AltRight',
-            'Space': ' ',
-            'ContextMenu': 'ContextMenu',
-            'ArrowUp': 'ArrowUp', 'ArrowDown': 'ArrowDown', 'ArrowLeft': 'ArrowLeft', 'ArrowRight': 'ArrowRight',
-            'Insert': 'Insert', 'Home': 'Home', 'PageUp': 'PageUp',
-            'Delete': 'Delete', 'End': 'End', 'PageDown': 'PageDown',
-            'PrintScreen': 'PrintScreen', 'ScrollLock': 'ScrollLock', 'Pause': 'Pause',
-        };
+        <script>
+                const keyMap = {
+                        'Escape': 'Escape', 'F1': 'F1', 'F2': 'F2', 'F3': 'F3', 'F4': 'F4', 'F5': 'F5', 'F6': 'F6',
+                        'F7': 'F7', 'F8': 'F8', 'F9': 'F9', 'F10': 'F10', 'F11': 'F11', 'F12': 'F12',
+                        'Backquote': '`', 'Digit1': '1', 'Digit2': '2', 'Digit3': '3', 'Digit4': '4', 'Digit5': '5',
+                        'Digit6': '6', 'Digit7': '7', 'Digit8': '8', 'Digit9': '9', 'Digit0': '0',
+                        'Minus': '-', 'Equal': '=', 'Backspace': 'Backspace',
+                        'Tab': 'Tab',
+                        'KeyQ': 'q', 'KeyW': 'w', 'KeyE': 'e', 'KeyR': 'r', 'KeyT': 't', 'KeyY': 'y',
+                        'KeyU': 'u', 'KeyI': 'i', 'KeyO': 'o', 'KeyP': 'p',
+                        'BracketLeft': '[', 'BracketRight': ']', 'Backslash': '\\',
+                        'CapsLock': 'CapsLock',
+                        'KeyA': 'a', 'KeyS': 's', 'KeyD': 'd', 'KeyF': 'f', 'KeyG': 'g', 'KeyH': 'h',
+                        'KeyJ': 'j', 'KeyK': 'k', 'KeyL': 'l',
+                        'Semicolon': ';', 'Quote': "'", 'Enter': 'Enter',
+                        'ShiftLeft': 'ShiftLeft', 'ShiftRight': 'ShiftRight',
+                        'KeyZ': 'z', 'KeyX': 'x', 'KeyC': 'c', 'KeyV': 'v', 'KeyB': 'b', 'KeyN': 'n', 'KeyM': 'm',
+                        'Comma': ',', 'Period': '.', 'Slash': '/',
+                        'ControlLeft': 'ControlLeft', 'ControlRight': 'ControlRight',
+                        'MetaLeft': 'MetaLeft', 'MetaRight': 'MetaRight',
+                        'AltLeft': 'AltLeft', 'AltRight': 'AltRight',
+                        'Space': ' ',
+                        'ContextMenu': 'ContextMenu',
+                        'ArrowUp': 'ArrowUp', 'ArrowDown': 'ArrowDown', 'ArrowLeft': 'ArrowLeft', 'ArrowRight': 'ArrowRight',
+                        'Insert': 'Insert', 'Home': 'Home', 'PageUp': 'PageUp',
+                        'Delete': 'Delete', 'End': 'End', 'PageDown': 'PageDown',
+                        'PrintScreen': 'PrintScreen', 'ScrollLock': 'ScrollLock', 'Pause': 'Pause',
+                };
 
-        let capsActive = false;
+                let capsActive = false;
 
-        document.addEventListener('keydown', (e) => {
-            e.preventDefault();
-            const val = keyMap[e.code];
-            if (!val) return;
-            document.querySelectorAll(`.key[data-key="${CSS.escape(val)}"]`).forEach(k => k.classList.add('pressed'));
-            if (e.code === 'CapsLock') {
-                capsActive = !capsActive;
-                document.getElementById('led-caps').classList.toggle('active', capsActive);
-            }
-        });
+                document.addEventListener('keydown', (e) => {
+                        e.preventDefault();
+                        const val = keyMap[e.code];
+                        if (!val) return;
+                        document.querySelectorAll(`.key[data-key="${CSS.escape(val)}"]`).forEach(k => k.classList.add('pressed'));
+                        if (e.code === 'CapsLock') {
+                                capsActive = !capsActive;
+                                document.getElementById('led-caps').classList.toggle('active', capsActive);
+                        }
+                });
 
-        document.addEventListener('keyup', (e) => {
-            const val = keyMap[e.code];
-            if (!val) return;
-            document.querySelectorAll(`.key[data-key="${CSS.escape(val)}"]`).forEach(k => k.classList.remove('pressed'));
-        });
+                document.addEventListener('keyup', (e) => {
+                        const val = keyMap[e.code];
+                        if (!val) return;
+                        document.querySelectorAll(`.key[data-key="${CSS.escape(val)}"]`).forEach(k => k.classList.remove('pressed'));
+                });
 
-        document.querySelectorAll('.key').forEach(key => {
-            key.addEventListener('mousedown', () => key.classList.add('pressed'));
-            key.addEventListener('mouseup', () => key.classList.remove('pressed'));
-            key.addEventListener('mouseleave', () => key.classList.remove('pressed'));
-        });
-    </script>
+                document.querySelectorAll('.key').forEach(key => {
+                        key.addEventListener('mousedown', () => key.classList.add('pressed'));
+                        key.addEventListener('mouseup', () => key.classList.remove('pressed'));
+                        key.addEventListener('mouseleave', () => key.classList.remove('pressed'));
+                });
+
+                // ===================== AUTO DEMO ANIMATION (LEFT TO RIGHT) =====================
+                const autoPressSequence = [
+                        // Row 0
+                        'Escape', 'F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8', 'F9', 'F10', 'F11', 'F12', 'PrintScreen', 'ScrollLock', 'Pause',
+                        // Row 1
+                        '`', '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '-', '=', 'Backspace', 'Insert', 'Home', 'PageUp',
+                        // Row 2
+                        'Tab', 'q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p', '[', ']', '\\', 'Delete', 'End', 'PageDown',
+                        // Row 3
+                        'CapsLock', 'a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l', ';', "'", 'Enter',
+                        // Row 4
+                        'ShiftLeft', 'z', 'x', 'c', 'v', 'b', 'n', 'm', ',', '.', '/', 'ShiftRight', 'ArrowUp',
+                        // Row 5
+                        'ControlLeft', 'MetaLeft', 'AltLeft', ' ', 'AltRight', 'MetaRight', 'ContextMenu', 'ControlRight', 'ArrowLeft', 'ArrowDown', 'ArrowRight'
+                ];
+
+                let autoIndex = 0;
+                let autoTimer = null;
+                let idleTimeout = null;
+                const IDLE_DELAY = 5000; // Start auto animation after 5 seconds of inactivity
+
+                function startAutoPress() {
+                        if (autoTimer) return;
+                        autoTimer = setInterval(() => {
+                                const keyVal = autoPressSequence[autoIndex];
+                                autoIndex = (autoIndex + 1) % autoPressSequence.length;
+
+                                const keys = document.querySelectorAll(`.key[data-key="${CSS.escape(keyVal)}"]`);
+                                keys.forEach(k => {
+                                        k.classList.add('pressed');
+
+                                        if (keyVal === 'CapsLock') {
+                                                capsActive = !capsActive;
+                                                document.getElementById('led-caps').classList.toggle('active', capsActive);
+                                        }
+
+                                        setTimeout(() => {
+                                                k.classList.remove('pressed');
+                                        }, 400); // Hold key for 400ms
+                                });
+                        }, 500); // Press next key every 500ms (0.5s delay)
+                }
+
+                function stopAutoPress() {
+                        if (autoTimer) {
+                                clearInterval(autoTimer);
+                                autoTimer = null;
+                        }
+                        document.querySelectorAll('.key.pressed').forEach(k => k.classList.remove('pressed'));
+                }
+
+                function resetIdleTimer() {
+                        stopAutoPress();
+                        clearTimeout(idleTimeout);
+                        idleTimeout = setTimeout(startAutoPress, IDLE_DELAY);
+                }
+
+                // Reset idle timer on any user interaction
+                ['keydown', 'keyup', 'mousedown', 'mouseup', 'mousemove'].forEach(evt => {
+                        document.addEventListener(evt, resetIdleTimer);
+                });
+
+                // Initialize animation on load
+                resetIdleTimer();
+        </script>
 
 </body>
 
