@@ -388,3 +388,82 @@ h1 {
     /* total width = 3 keys + 2 gaps, center key sits in middle */
     width: calc(56px * 3 + var(--gap) * 2);
 }
+
+/* ----------------------------------------
+   DISPLAY CONTAINER (I LOVE U + PIXEL HEART)
+---------------------------------------- */
+
+.display-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    height: 60px;
+    margin-top: 10px;
+    margin-bottom: 32px;
+}
+
+.pixel-text {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    height: 34px;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.pixel-letter {
+    display: grid;
+    grid-template-rows: repeat(5, 6px);
+    gap: 1px;
+}
+
+.caret {
+    width: 6px;
+    height: 34px;
+    background-color: #ff2a85;
+    box-shadow: 0 0 8px #ff2a85;
+    animation: caretBlink 0.8s infinite;
+}
+
+@keyframes caretBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.pixel-heart {
+    display: grid;
+    grid-template-columns: repeat(9, 6px);
+    grid-template-rows: repeat(8, 6px);
+    gap: 1px;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.pixel-heart.visible {
+    opacity: 1;
+}
+
+.pixel {
+    width: 6px;
+    height: 6px;
+    background-color: transparent;
+}
+
+.pixel.active {
+    background-color: #ff2a85;
+    box-shadow: 0 0 8px #ff2a85;
+    animation: heartBlink 2.5s ease-in-out infinite;
+}
+
+@keyframes heartBlink {
+    0%, 100% {
+        background-color: #ff2a85;
+        box-shadow: 0 0 10px #ff2a85;
+        opacity: 1;
+    }
+    50% {
+        background-color: rgba(255, 42, 133, 0.25);
+        box-shadow: 0 0 0px transparent;
+        opacity: 0.4;
+    }
+}
